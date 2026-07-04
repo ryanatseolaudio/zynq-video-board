@@ -712,11 +712,6 @@
         "uuid": "de355b7f-66b6-4415-9a13-1426f4236143"
       },
       {
-        "filename": "[5]_HDMI.kicad_sch",
-        "name": "[5]_HDMI",
-        "uuid": "3295afc8-b5ae-4d50-a901-6708598eecb1"
-      },
-      {
         "filename": "[8]_Peripherals.kicad_sch",
         "name": "[8]_Peripherals",
         "uuid": "fc8938e8-9cc1-45f4-837a-29bb48576a73"
@@ -740,11 +735,6 @@
         "filename": "[6]_Debug.kicad_sch",
         "name": "[6]_Debug",
         "uuid": "2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-      },
-      {
-        "filename": "[7]_CSI.kicad_sch",
-        "name": "[7]_CSI",
-        "uuid": "9768df0c-c4cc-4fef-b557-b8adfac12810"
       }
     ],
     "used_designators": "",
@@ -772,16 +762,8 @@
       "[4]_USB"
     ],
     [
-      "3295afc8-b5ae-4d50-a901-6708598eecb1",
-      "[5]_HDMI"
-    ],
-    [
       "2a8cfae6-6a46-42da-9d69-1e12b0c6dd96",
       "[6]_Debug"
-    ],
-    [
-      "9768df0c-c4cc-4fef-b557-b8adfac12810",
-      "[7]_CSI"
     ],
     [
       "fc8938e8-9cc1-45f4-837a-29bb48576a73",

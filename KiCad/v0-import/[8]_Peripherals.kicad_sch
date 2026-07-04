@@ -1281,218 +1281,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Zynq-Video-Board-Rev-1.2:root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ESD Suppressors 4-CH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*TPD4E05U06_PASS*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB_1_0"
-				(polyline
-					(pts
-						(xy -1.524 -8.89) (xy 0 -7.874) (xy -1.524 -6.858) (xy -1.524 -8.89)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -7.112) (xy 0 -8.636) (xy -0.254 -8.636)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -7.874) (xy -3.302 -7.874)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 7.62 -10.16)
-					(end -10.16 0)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 270)
-					(length 5.08)
-					(name "CH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 5.08)
-					(name "CH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 270)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 5.08)
-					(name "CH3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 5.08 270)
-					(length 5.08)
-					(name "CH4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Zynq-Video-Board-Rev-1.2:root_1_R_10k_0402_Zynq-Video-Board-Rev-1.2.SCHLIB"
 			(pin_numbers
 				(hide yes)
@@ -1611,467 +1399,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Zynq-Video-Board-Rev-1.2:root_2_SSW-106-02-G-D-RA_Zynq-Video-Board-Rev-1.2.SCHLIB"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Board-To-Board Connector, Right Angle, 2.54 mm, 12 Contacts, Receptacle, SSW Series, Through Hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*SSW-106-02-G-D-RA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "root_2_SSW-106-02-G-D-RA_Zynq-Video-Board-Rev-1.2.SCHLIB_1_0"
-				(rectangle
-					(start -15.24 2.54)
-					(end 2.54 -2.54)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -13.208 1.905)
-					(end -12.192 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -13.208 -0.635)
-					(end -12.192 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -10.668 1.905)
-					(end -9.652 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -10.668 -0.635)
-					(end -9.652 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -8.128 1.905)
-					(end -7.112 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -8.128 -0.635)
-					(end -7.112 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -5.588 1.905)
-					(end -4.572 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -5.588 -0.635)
-					(end -4.572 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -3.048 1.905)
-					(end -2.032 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -3.048 -0.635)
-					(end -2.032 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -0.508 1.905)
-					(end 0.508 0.635)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(rectangle
-					(start -0.508 -0.635)
-					(end 0.508 -1.905)
-					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 1)
-					)
-				)
-				(pin passive line
-					(at 0 7.62 270)
-					(length 6.35)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 7.62 270)
-					(length 6.35)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 270)
-					(length 6.35)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 7.62 270)
-					(length 6.35)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 7.62 270)
-					(length 6.35)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 7.62 270)
-					(length 6.35)
-					(name "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 6.35)
-					(name "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -7.62 90)
-					(length 6.35)
-					(name "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 90)
-					(length 6.35)
-					(name "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -7.62 90)
-					(length 6.35)
-					(name "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -7.62 90)
-					(length 6.35)
-					(name "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -7.62 90)
-					(length 6.35)
-					(name "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2430,17 +1757,6 @@
 		)
 		(uuid "daf05cdb-dab2-4897-a77e-835efa600848")
 	)
-	(text "Pmod interfaces"
-		(exclude_from_sim no)
-		(at 101.6 185.2422 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-			(justify left bottom)
-		)
-		(uuid "e2170287-85a6-40dc-9bbe-8225f27f6b6e")
-	)
 	(text "www.antmicro.com"
 		(exclude_from_sim no)
 		(at 360.68 290.6522 0)
@@ -2522,16 +1838,6 @@
 		(color 0 0 0 0)
 		(uuid "fac8e7d3-8c09-420d-8eab-bbfa323663e7")
 	)
-	(wire
-		(pts
-			(xy 147.32 208.1022) (xy 162.56 208.1022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00ad2763-d9c6-4aa3-8656-84f88ee038e4")
-	)
 	(polyline
 		(pts
 			(xy 297.18 271.6022) (xy 297.18 291.9222)
@@ -2565,16 +1871,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 241.1222) (xy 106.68 241.1222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0468d735-6b6f-4e14-ad42-ceb9d44f9bc7")
-	)
-	(wire
-		(pts
 			(xy 231.14 70.9422) (xy 231.14 76.0222)
 		)
 		(stroke
@@ -2592,26 +1888,6 @@
 			(type default)
 		)
 		(uuid "0c57df39-7f65-4ed8-b03a-74a5a8b82d39")
-	)
-	(wire
-		(pts
-			(xy 251.46 203.0222) (xy 246.38 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dc3a63f-191c-4156-8bec-d62deb24cd76")
-	)
-	(wire
-		(pts
-			(xy 226.06 203.0222) (xy 226.06 197.9422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1042a451-6ec7-4e69-be10-2353669c7972")
 	)
 	(wire
 		(pts
@@ -2695,16 +1971,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 213.1822) (xy 261.62 213.1822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ae57d1b-7cb1-43dc-8dee-453ff00a2018")
-	)
-	(wire
-		(pts
 			(xy 91.44 68.4022) (xy 83.82 68.4022)
 		)
 		(stroke
@@ -2712,16 +1978,6 @@
 			(type default)
 		)
 		(uuid "2e8a3e2f-e7b2-46a2-a2c9-8e2a5e3028f8")
-	)
-	(wire
-		(pts
-			(xy 215.9 205.5622) (xy 231.14 205.5622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ef25655-99ee-407b-9106-6fcb8c38e204")
 	)
 	(wire
 		(pts
@@ -2745,36 +2001,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 213.1822) (xy 215.9 213.1822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "309996a4-108d-4245-9b05-b5c08d6e13b3")
-	)
-	(wire
-		(pts
-			(xy 266.7 241.1222) (xy 254 241.1222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30edaf55-8663-450f-b85b-9218b9fba488")
-	)
-	(wire
-		(pts
-			(xy 266.7 248.7422) (xy 266.7 253.8222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3284a24b-0b6b-4b5e-9089-f00dac105ae4")
-	)
-	(wire
-		(pts
 			(xy 152.4 111.5822) (xy 210.82 111.5822)
 		)
 		(stroke
@@ -2795,16 +2021,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 208.1022) (xy 215.9 208.1022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a758645-beb8-4538-acad-206e225c135b")
-	)
-	(wire
-		(pts
 			(xy 210.82 111.5822) (xy 210.82 124.2822)
 		)
 		(stroke
@@ -2822,16 +2038,6 @@
 			(type default)
 		)
 		(uuid "3ffa78bb-93de-487f-98f0-27fc73d820e3")
-	)
-	(wire
-		(pts
-			(xy 251.46 197.9422) (xy 251.46 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44527a88-81eb-4997-b6d1-4911611286e2")
 	)
 	(wire
 		(pts
@@ -2885,36 +2091,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 215.7222) (xy 162.56 215.7222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4aed71fe-9faa-4d72-8502-415d9b832f03")
-	)
-	(wire
-		(pts
-			(xy 231.14 203.0222) (xy 226.06 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ee646f8-c7c1-494b-ade4-95de82834156")
-	)
-	(wire
-		(pts
-			(xy 218.44 238.5822) (xy 205.74 238.5822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58ac3e40-d67b-4ed0-8a94-4c885c8e4f25")
-	)
-	(wire
-		(pts
 			(xy 162.56 70.9422) (xy 162.56 68.4022)
 		)
 		(stroke
@@ -2922,16 +2098,6 @@
 			(type default)
 		)
 		(uuid "5f7f6d56-f858-496c-9e67-dcd7750de739")
-	)
-	(wire
-		(pts
-			(xy 167.64 241.1222) (xy 154.94 241.1222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60cd9f54-a92e-43e4-b44b-d821a3327c8e")
 	)
 	(wire
 		(pts
@@ -2975,26 +2141,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 243.6622) (xy 205.74 243.6622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6aca5bbd-4957-4e6d-9797-7e602f1f9a65")
-	)
-	(wire
-		(pts
-			(xy 127 203.0222) (xy 127 197.9422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ba8ecfd-a5dc-4fc7-983f-8bf0bec089fa")
-	)
-	(wire
-		(pts
 			(xy 152.4 119.2022) (xy 172.72 119.2022)
 		)
 		(stroke
@@ -3005,16 +2151,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 243.6622) (xy 106.68 243.6622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cf621d5-835e-4a57-a3d1-764f83227f84")
-	)
-	(wire
-		(pts
 			(xy 137.16 121.7422) (xy 124.46 121.7422)
 		)
 		(stroke
@@ -3022,16 +2158,6 @@
 			(type default)
 		)
 		(uuid "72121bd7-b107-42c0-96b9-3210705fcc9f")
-	)
-	(wire
-		(pts
-			(xy 246.38 210.6422) (xy 261.62 210.6422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7394630e-6d55-40a1-8e56-9c2e6871dd61")
 	)
 	(wire
 		(pts
@@ -3065,16 +2191,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 248.7422) (xy 167.64 253.8222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b78c039-0b43-4bf3-ba4b-9de3d0a9314a")
-	)
-	(wire
-		(pts
 			(xy 63.5 68.4022) (xy 63.5 65.8622)
 		)
 		(stroke
@@ -3092,36 +2208,6 @@
 			(type default)
 		)
 		(uuid "7eba4f79-7161-4f3c-a3a6-48aa88c974e3")
-	)
-	(wire
-		(pts
-			(xy 218.44 241.1222) (xy 205.74 241.1222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f709471-10ec-4862-9631-cf50f9b01d2d")
-	)
-	(wire
-		(pts
-			(xy 132.08 213.1822) (xy 116.84 213.1822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80175d8d-43c2-4dab-a0ac-8bc67af3d2aa")
-	)
-	(wire
-		(pts
-			(xy 218.44 246.2022) (xy 205.74 246.2022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "822140eb-36c9-43b5-aa16-4c291c478c1c")
 	)
 	(wire
 		(pts
@@ -3145,26 +2231,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 248.7422) (xy 218.44 253.8222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "875da052-4c67-4554-a285-aab6a9723bf4")
-	)
-	(wire
-		(pts
-			(xy 246.38 205.5622) (xy 266.7 205.5622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87cec57c-9232-4487-8f00-950af4e7e9ef")
-	)
-	(wire
-		(pts
 			(xy 137.16 116.6622) (xy 124.46 116.6622)
 		)
 		(stroke
@@ -3175,16 +2241,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 205.5622) (xy 167.64 205.5622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89566595-48b7-4304-9969-3da017427dc2")
-	)
-	(wire
-		(pts
 			(xy 185.42 116.6622) (xy 185.42 124.2822)
 		)
 		(stroke
@@ -3192,26 +2248,6 @@
 			(type default)
 		)
 		(uuid "896ecf96-e11d-4fff-89b1-5ab87ce31a3b")
-	)
-	(wire
-		(pts
-			(xy 132.08 210.6422) (xy 116.84 210.6422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89e7e098-6912-4b28-81a9-bc72855ca425")
-	)
-	(wire
-		(pts
-			(xy 152.4 197.9422) (xy 152.4 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8da73aab-0953-4bac-bda9-d7c6f96fb2fb")
 	)
 	(wire
 		(pts
@@ -3236,36 +2272,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 243.6622) (xy 154.94 243.6622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "921ac6e8-b0e1-4f76-8dac-a2f017fc95d7")
-	)
-	(wire
-		(pts
-			(xy 119.38 248.7422) (xy 119.38 253.8222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92ca4795-49b5-4acf-a5a3-7bc1c7ae93cb")
-	)
-	(wire
-		(pts
-			(xy 132.08 215.7222) (xy 116.84 215.7222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94968e07-5f1d-4745-ba63-1547899c6ef5")
-	)
-	(wire
-		(pts
 			(xy 152.4 109.0422) (xy 223.52 109.0422)
 		)
 		(stroke
@@ -3283,16 +2289,6 @@
 			(type default)
 		)
 		(uuid "98865dab-5863-42de-99a3-538094df0f30")
-	)
-	(wire
-		(pts
-			(xy 147.32 213.1822) (xy 162.56 213.1822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98d66c79-2bd9-49fc-ae89-35e19e6a3244")
 	)
 	(wire
 		(pts
@@ -3316,16 +2312,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 208.1022) (xy 261.62 208.1022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ac6571e-e9bd-44a2-9104-5c6b92c74a4f")
-	)
-	(wire
-		(pts
 			(xy 63.5 68.4022) (xy 58.42 68.4022)
 		)
 		(stroke
@@ -3333,16 +2319,6 @@
 			(type default)
 		)
 		(uuid "9ad4a6dc-1b18-4c38-8759-3c4fab0be713")
-	)
-	(wire
-		(pts
-			(xy 167.64 246.2022) (xy 154.94 246.2022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c58a84c-f83f-48d0-a56f-5b72cc1fe122")
 	)
 	(polyline
 		(pts
@@ -3354,16 +2330,6 @@
 			(color 0 0 0 1)
 		)
 		(uuid "9e5046b4-57fd-44da-9bb0-67b4fb573e86")
-	)
-	(wire
-		(pts
-			(xy 266.7 246.2022) (xy 254 246.2022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a203d022-59ac-49a2-a436-6d5a2015dae1")
 	)
 	(wire
 		(pts
@@ -3398,16 +2364,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 205.5622) (xy 132.08 205.5622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a53e3227-8f4e-407c-9364-f5b81fafae6f")
-	)
-	(wire
-		(pts
 			(xy 68.58 68.4022) (xy 63.5 68.4022)
 		)
 		(stroke
@@ -3438,16 +2394,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 238.5822) (xy 254 238.5822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aead67e2-b10f-49c3-b966-50867fecd828")
-	)
-	(wire
-		(pts
 			(xy 134.62 50.6222) (xy 134.62 55.7022)
 		)
 		(stroke
@@ -3458,26 +2404,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 243.6622) (xy 254 243.6622)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b374acdc-3bb0-4289-99be-f5fb8d2bd8c8")
-	)
-	(wire
-		(pts
-			(xy 152.4 203.0222) (xy 147.32 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3ee7e42-0788-4b55-837e-578173a67bad")
-	)
-	(wire
-		(pts
 			(xy 160.02 134.4422) (xy 160.02 131.9022)
 		)
 		(stroke
@@ -3485,16 +2411,6 @@
 			(type default)
 		)
 		(uuid "b44c3f77-fbd0-4494-825d-2ff22c46d725")
-	)
-	(wire
-		(pts
-			(xy 167.64 238.5822) (xy 154.94 238.5822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b47c4c1e-283c-4011-aace-c48071549a6f")
 	)
 	(wire
 		(pts
@@ -3535,46 +2451,6 @@
 			(type default)
 		)
 		(uuid "c107a405-e5e7-4f11-b570-fad83f7998e9")
-	)
-	(wire
-		(pts
-			(xy 119.38 238.5822) (xy 106.68 238.5822)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c546597a-90a0-4627-8556-ecf7edd8f3a8")
-	)
-	(wire
-		(pts
-			(xy 119.38 246.2022) (xy 106.68 246.2022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c707faaf-9650-4a68-999e-6c49dae4db2f")
-	)
-	(wire
-		(pts
-			(xy 147.32 210.6422) (xy 162.56 210.6422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c72c6bea-7871-47f7-9b65-a0abab4ba272")
-	)
-	(wire
-		(pts
-			(xy 246.38 215.7222) (xy 261.62 215.7222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbaf077c-4130-4cad-883c-16174c8e4098")
 	)
 	(wire
 		(pts
@@ -3679,16 +2555,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 215.7222) (xy 215.9 215.7222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e71a02a0-b6b4-4259-b3a8-560aabcfd525")
-	)
-	(wire
-		(pts
 			(xy 152.4 106.5022) (xy 236.22 106.5022)
 		)
 		(stroke
@@ -3716,16 +2582,6 @@
 			(type default)
 		)
 		(uuid "eb7da8d4-15af-49af-8ed3-ec265b4468af")
-	)
-	(wire
-		(pts
-			(xy 132.08 203.0222) (xy 127 203.0222)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edceae42-a320-4fd3-8d58-242e1c6d4f8f")
 	)
 	(wire
 		(pts
@@ -3781,16 +2637,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 208.1022) (xy 116.84 208.1022)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8f25288-58a8-4501-ae8f-94f682eb59b0")
-	)
-	(wire
-		(pts
 			(xy 248.92 103.9622) (xy 248.92 124.2822)
 		)
 		(stroke
@@ -3829,16 +2675,6 @@
 			(color 0 0 0 1)
 		)
 		(uuid "fc83588d-cfd4-4b0a-9d2e-3cb37eb17aa3")
-	)
-	(wire
-		(pts
-			(xy 231.14 210.6422) (xy 215.9 210.6422)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff33a7ac-8ccc-4e93-9738-2f2db624914a")
 	)
 	(image
 		(at 65.881 272.2372)
@@ -220565,26 +219401,6 @@
 		)
 		(uuid "0192dc83-845a-42ad-9314-803846ba7ce2")
 	)
-	(label "CN_B3_P"
-		(at 154.94 243.6622 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0a881b21-20de-4eb1-8dbe-e8fb45237724")
-	)
-	(label "CN_B3_P"
-		(at 119.38 215.7222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "100b191a-72e5-4b8b-bbb9-473b5991216f")
-	)
 	(label "BTN4"
 		(at 246.38 68.4022 0)
 		(effects
@@ -220594,26 +219410,6 @@
 			(justify left bottom)
 		)
 		(uuid "178ed935-72c4-49e5-94d1-d93303758c7b")
-	)
-	(label "CN_B1_P"
-		(at 106.68 243.6622 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a994661-f0f7-4d1a-b046-994833be0c15")
-	)
-	(label "CN_B4_P"
-		(at 149.86 215.7222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c47800f-8146-4ef7-85d6-708b923ef8b5")
 	)
 	(label "LED4"
 		(at 124.46 114.1222 0)
@@ -220625,16 +219421,6 @@
 		)
 		(uuid "2d10b5c5-18fa-466f-bce3-c4b82cfce8ad")
 	)
-	(label "CN_B3_N"
-		(at 119.38 213.1822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "32e02422-d7e0-460a-9c8a-d444da4bd4c8")
-	)
 	(label "LED5"
 		(at 124.46 111.5822 0)
 		(effects
@@ -220644,26 +219430,6 @@
 			(justify left bottom)
 		)
 		(uuid "3c650083-7762-4e3c-8af2-fd7bc7bd2f69")
-	)
-	(label "CN_C4_P"
-		(at 248.92 215.7222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "410e7ab2-1839-4950-8cdd-a4a3254940a0")
-	)
-	(label "CN_B2_N"
-		(at 106.68 241.1222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "414f3274-83d7-4cca-bdd4-c85bbcd958bf")
 	)
 	(label "LED2"
 		(at 124.46 119.2022 0)
@@ -220685,46 +219451,6 @@
 		)
 		(uuid "566f2fc8-c767-470d-8c0f-4d586cd40519")
 	)
-	(label "CN_C4_N"
-		(at 248.92 213.1822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6541a92e-c814-49b5-bdd6-580acddd3d27")
-	)
-	(label "CN_B4_N"
-		(at 154.94 241.1222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "70e22126-7654-40a2-ad10-8850a8963df5")
-	)
-	(label "CN_B4_P"
-		(at 154.94 246.2022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74f73258-666f-4caf-9459-d5d3ce4ae1a5")
-	)
-	(label "CN_C3_P"
-		(at 218.44 215.7222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "761cc6eb-f964-4c6b-aab6-eadf51b4ef7e")
-	)
 	(label "LED7"
 		(at 124.46 106.5022 0)
 		(effects
@@ -220734,16 +219460,6 @@
 			(justify left bottom)
 		)
 		(uuid "78ca4738-3677-4fbd-be55-a6ef28fc52b2")
-	)
-	(label "CN_C2_N"
-		(at 205.74 241.1222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e2800d0-69d8-42fa-ad8a-29718ce4e002")
 	)
 	(label "LED8"
 		(at 124.46 103.9622 0)
@@ -220755,36 +219471,6 @@
 		)
 		(uuid "8dbd9950-3a40-4b7a-bc78-71a5215d01c9")
 	)
-	(label "CN_C2_P"
-		(at 248.92 210.6422 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96b3d4f3-7aaf-40ee-90ca-8c6656e34866")
-	)
-	(label "CN_C4_N"
-		(at 254 241.1222 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9a6e285c-f211-4070-bf64-ce2963d2a97d")
-	)
-	(label "CN_B4_N"
-		(at 149.86 213.1822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "acae0167-5d7d-4bae-a7ff-4b7da6ba360c")
-	)
 	(label "LED1"
 		(at 124.46 121.7422 0)
 		(effects
@@ -220794,116 +219480,6 @@
 			(justify left bottom)
 		)
 		(uuid "b1210f33-ddcc-4521-addc-637f7b23a292")
-	)
-	(label "CN_C3_N"
-		(at 218.44 213.1822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b3de5344-2be2-4994-b579-413b75ef6556")
-	)
-	(label "CN_B2_P"
-		(at 106.68 246.2022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b4e844a7-9eb8-4afe-be4a-e8e5b2d0278f")
-	)
-	(label "CN_B1_N"
-		(at 119.38 208.1022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf18edc4-902f-4966-9650-adbd7619a537")
-	)
-	(label "CN_C1_N"
-		(at 218.44 208.1022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c6fa2200-2b21-4ddd-9705-fb7ca821b3c3")
-	)
-	(label "CN_C4_P"
-		(at 254 246.2022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c749aef8-7cc4-45aa-a357-ed657adfd19f")
-	)
-	(label "CN_B1_P"
-		(at 119.38 210.6422 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9875ed3-55ef-40b9-83b1-0c069faef05d")
-	)
-	(label "CN_C2_N"
-		(at 248.92 208.1022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce084c9c-bdfc-43af-9afe-5e3b6e512abb")
-	)
-	(label "CN_C2_P"
-		(at 205.74 246.2022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cf144543-e0be-4a0a-815a-29ce18f24eb8")
-	)
-	(label "CN_C3_N"
-		(at 254 238.5822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d1dc7fd9-c74f-41f2-954e-764d5feba4ac")
-	)
-	(label "CN_B2_N"
-		(at 149.86 208.1022 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d60ac6cf-7fbe-4009-a9c0-efdb8e3406b3")
-	)
-	(label "CN_B2_P"
-		(at 149.86 210.6422 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "db504720-a1e3-4402-a62a-cd4deed9b6fc")
 	)
 	(label "BTN1"
 		(at 38.1 68.4022 0)
@@ -220915,36 +219491,6 @@
 		)
 		(uuid "dd25e7e4-3704-497d-b323-a06bb875ecb1")
 	)
-	(label "CN_C1_P"
-		(at 205.74 243.6622 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e4f6e46b-01af-48a6-b814-314a4ef43467")
-	)
-	(label "CN_C1_N"
-		(at 205.74 238.5822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ebfd9e0b-7e9b-4ffc-b9cb-8e70d223b117")
-	)
-	(label "CN_B1_N"
-		(at 106.68 238.5822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef718fd3-b7b8-46d8-9e06-efef44690048")
-	)
 	(label "BTN3"
 		(at 177.8 68.4022 0)
 		(effects
@@ -220955,16 +219501,6 @@
 		)
 		(uuid "f0352bd4-a27a-4124-b383-a06a5f672d32")
 	)
-	(label "CN_B3_N"
-		(at 154.94 238.5822 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f1fd477c-1ec1-477c-b095-bd7f2891f802")
-	)
 	(label "BTN2"
 		(at 106.68 68.4022 0)
 		(effects
@@ -220974,184 +219510,6 @@
 			(justify left bottom)
 		)
 		(uuid "f43edd90-3667-4b55-ae05-ba9b6425066b")
-	)
-	(label "CN_C3_P"
-		(at 254 243.6622 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f829eeb6-3074-4b75-9779-daa228401508")
-	)
-	(label "CN_C1_P"
-		(at 218.44 210.6422 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ff6817e0-ba29-4abb-8d95-001e97a84eb0")
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_2_SSW-106-02-G-D-RA_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 139.7 215.7222 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05d02647-e24a-4703-9988-04ea0e266eb1")
-		(property "Reference" "J6"
-			(at 137.16 220.8022 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 131.572 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "SSW-106-02-G-D-RA"
-			(at 139.7 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Board-To-Board Connector, Right Angle, 2.54 mm, 12 Contacts, Receptacle, SSW Series, Through Hole"
-			(at 139.7 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "SSW-106-02-G-D-RA"
-			(at 137.16 225.8822 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "SSW-106-02-G-D-RA"
-			(at 131.572 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "SAMTEC"
-			(at 137.16 223.3422 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "SSW-106-02-G-D-RA"
-			(at 131.572 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "10"
-			(uuid "58a5ec56-3ada-4d22-bae0-c68f1c63d64a")
-		)
-		(pin "8"
-			(uuid "2a505f35-4832-4fab-85a0-5c2ae772b321")
-		)
-		(pin "11"
-			(uuid "9ca6414b-abe9-4e6f-86f9-83ba20e3eb30")
-		)
-		(pin "5"
-			(uuid "1c0c71c6-0b77-4f5c-87d0-b80997954c4c")
-		)
-		(pin "6"
-			(uuid "4184887d-747c-460c-bcba-afbba26bab81")
-		)
-		(pin "9"
-			(uuid "46f9f4ea-9c09-45fc-bad0-3c132a558587")
-		)
-		(pin "12"
-			(uuid "361c0b74-d266-4408-b5ad-60ef8d2b91bf")
-		)
-		(pin "1"
-			(uuid "70d36c3b-78a1-4e17-9bb9-1be7988e43f5")
-		)
-		(pin "3"
-			(uuid "cdcb665a-3b8b-4be0-a12f-c99262d50362")
-		)
-		(pin "2"
-			(uuid "ea417b99-e177-49d7-80e7-a0d030628d00")
-		)
-		(pin "4"
-			(uuid "257ebfc5-0f8b-4428-b75f-ed7643b2da86")
-		)
-		(pin "7"
-			(uuid "c19c1a26-a16b-4501-a130-1b70dfe9f718")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
@@ -221929,80 +220287,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
-		(at 152.4 197.9422 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "318d6fed-634a-448e-85af-24ec5e760c0a")
-		(property "Reference" "#PWR?"
-			(at 152.4 197.9422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 152.4 194.1322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "2b1a7ca7-5bff-4472-b621-974fc052bd68")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
 		(at 185.42 134.4422 0)
 		(unit 1)
@@ -222066,81 +220350,6 @@
 		)
 		(pin ""
 			(uuid "23f6196c-17d4-489d-9e99-ddbb127fa81c")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 266.7 205.5622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "390a71ba-c506-4b68-88bb-f2b01ed9715b")
-		(property "Reference" "#PWR?"
-			(at 266.7 205.5622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 270.51 205.5622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 266.7 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "2b6f408c-3cce-47e5-93f3-f3e4b1f6dfb3")
 		)
 		(instances
 			(project "v0-import"
@@ -222276,217 +220485,6 @@
 			(project "v0-import"
 				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
 					(reference "LED5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 218.44 253.8222 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fc58b25-c389-459d-877b-a2f16e830478")
-		(property "Reference" "#PWR?"
-			(at 218.44 253.8222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 218.44 257.6322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "feb6cdad-d4ce-4b1f-88db-be9c3fc22643")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 172.72 243.6622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "478ce692-c058-453f-ab5b-92d412445ed1")
-		(property "Reference" "D9"
-			(at 172.72 256.3622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 171.45 247.4722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "TPD4E05U06_PASS"
-			(at 172.72 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Suppressors 4-CH"
-			(at 172.72 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "TPD4E05U06_PASS"
-			(at 167.132 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "TPD4E05U06"
-			(at 167.132 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER" "TEXAS INSTRUMENTS"
-			(at 185.42 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "TPD4E05U06DQAR"
-			(at 187.96 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "2"
-			(uuid "45b0f16f-dda3-4cb1-aaae-209dbea44b42")
-		)
-		(pin "4"
-			(uuid "ac7961c8-af5c-46cd-a090-77ff2c580d70")
-		)
-		(pin "1"
-			(uuid "4958f820-eee0-4375-9b43-6abef0d8e340")
-		)
-		(pin "3"
-			(uuid "1bc9432a-5c8e-476e-8f62-2777935644cb")
-		)
-		(pin "5"
-			(uuid "c32fd706-1c83-4b70-9142-b7ace1f0ad44")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -222757,164 +220755,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_2_SSW-106-02-G-D-RA_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 238.76 215.7222 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60ffa453-5e99-4f14-a4e4-08c90f88e2c2")
-		(property "Reference" "J7"
-			(at 236.22 220.8022 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 230.632 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "SSW-106-02-G-D-RA"
-			(at 238.76 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Board-To-Board Connector, Right Angle, 2.54 mm, 12 Contacts, Receptacle, SSW Series, Through Hole"
-			(at 238.76 215.7222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "SSW-106-02-G-D-RA"
-			(at 236.22 225.8822 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "SSW-106-02-G-D-RA"
-			(at 230.632 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MANUFACTURER" "SAMTEC"
-			(at 236.22 223.3422 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "SSW-106-02-G-D-RA"
-			(at 230.632 213.1822 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "4b0cad32-5af7-44e4-bd92-015a809c8b2d")
-		)
-		(pin "2"
-			(uuid "ce63a56f-249b-4e76-9061-d534c2714b6c")
-		)
-		(pin "3"
-			(uuid "c0940cd8-223c-4127-afe2-7d0dd5f0ce3b")
-		)
-		(pin "4"
-			(uuid "228d5574-5bd5-4c6a-908c-632feb5ca03f")
-		)
-		(pin "6"
-			(uuid "378af0ab-e593-4992-b029-b8fab342a663")
-		)
-		(pin "5"
-			(uuid "f4fc9233-1da8-44b9-9344-06525c70c8c8")
-		)
-		(pin "10"
-			(uuid "f7bbbb69-78c8-4e80-8e99-5e2fb149bb88")
-		)
-		(pin "11"
-			(uuid "8d0baed7-39d6-4c9c-a06d-12b6146c280e")
-		)
-		(pin "8"
-			(uuid "fb0b022a-2064-42a2-b777-690f763efc97")
-		)
-		(pin "7"
-			(uuid "8ec91175-7e51-4dfd-89e7-e645dc0d75c6")
-		)
-		(pin "9"
-			(uuid "fa4f9a08-a2ae-4d1a-acad-754d616442fd")
-		)
-		(pin "12"
-			(uuid "0b7b361a-ae6b-4262-8977-f0d5ca512850")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
 		(at 134.62 50.6222 180)
 		(unit 1)
@@ -222978,80 +220818,6 @@
 		)
 		(pin ""
 			(uuid "8cdec5af-487b-40a9-b3d6-a5b6277948db")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 266.7 253.8222 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6947f43e-9f4f-40e4-ae16-06e66ae192e8")
-		(property "Reference" "#PWR?"
-			(at 266.7 253.8222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 266.7 257.6322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 266.7 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "beeb22ab-d297-48a7-aef0-7808e2b90b7e")
 		)
 		(instances
 			(project "v0-import"
@@ -223332,81 +221098,6 @@
 			(project "v0-import"
 				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
 					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 215.9 205.5622 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81d063e5-7108-4060-af65-c44139e3d070")
-		(property "Reference" "#PWR?"
-			(at 215.9 205.5622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 212.09 205.5622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "5adcf808-ad3f-4d2b-9626-69e1813cbd9e")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -224051,217 +221742,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
-		(at 226.06 197.9422 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ddfa185-42a5-4920-99d9-cd5ac2ae1e4b")
-		(property "Reference" "#PWR?"
-			(at 226.06 197.9422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 226.06 194.1322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "9f6b35fd-cd19-4988-8799-81ea18f4c9f2")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 223.52 243.6622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a506f113-b8a1-4108-9fe5-7b124cb1323c")
-		(property "Reference" "D10"
-			(at 223.52 256.3622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 222.25 247.4722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "TPD4E05U06_PASS"
-			(at 223.52 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Suppressors 4-CH"
-			(at 223.52 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "TPD4E05U06_PASS"
-			(at 217.932 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "TPD4E05U06"
-			(at 217.932 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER" "TEXAS INSTRUMENTS"
-			(at 236.22 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "TPD4E05U06DQAR"
-			(at 238.76 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "5"
-			(uuid "1a6faa65-6913-4e07-ad27-ad7c25fbfffd")
-		)
-		(pin "4"
-			(uuid "cda5b15e-c71c-46d2-ba25-4d84298a6f9d")
-		)
-		(pin "3"
-			(uuid "399841bf-54ea-4933-a957-9229f51dbd44")
-		)
-		(pin "2"
-			(uuid "e6e987ce-618d-447d-bc39-6c8b5cdff502")
-		)
-		(pin "1"
-			(uuid "dc87d042-849a-46ba-8935-8722bff5bd31")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2:root_0_TACTILE_SWITCH_Zynq-Video-Board-Rev-1.2.SCHLIB")
 		(at 215.9 70.9422 90)
 		(unit 1)
@@ -224390,143 +221870,6 @@
 			(project "v0-import"
 				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 124.46 243.6622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "add1c901-5c86-4774-bb7f-9a0f1a2ecd1b")
-		(property "Reference" "D7"
-			(at 124.46 256.3622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 123.19 247.4722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "TPD4E05U06_PASS"
-			(at 124.46 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Suppressors 4-CH"
-			(at 124.46 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "TPD4E05U06_PASS"
-			(at 118.872 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "TPD4E05U06"
-			(at 118.872 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER" "TEXAS INSTRUMENTS"
-			(at 137.16 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "TPD4E05U06DQAR"
-			(at 139.7 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "2"
-			(uuid "2716af9c-9930-4738-b338-bbdacf8257a8")
-		)
-		(pin "5"
-			(uuid "fc5ddbe7-2148-4142-9c4c-ac75f1d5793d")
-		)
-		(pin "1"
-			(uuid "ab6f8413-0c35-4924-9880-e3570e1e7379")
-		)
-		(pin "4"
-			(uuid "c991b976-1d9d-4fd6-b406-7e6779f4bfb8")
-		)
-		(pin "3"
-			(uuid "6cebe08c-1984-41b9-b6e1-9e0f9f6f3b5b")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -224787,80 +222130,6 @@
 			(project "v0-import"
 				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
 					(reference "LED1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
-		(at 127 197.9422 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bcb75f68-c0cf-4f86-9a2a-0b173294a7e4")
-		(property "Reference" "#PWR?"
-			(at 127 197.9422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 127 194.1322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 127 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "b0210e09-242a-4f57-8fdd-416856bdd620")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -225559,143 +222828,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2:root_0_TPD4E05U06_Zynq-Video-Board-Rev-1.2.SCHLIB")
-		(at 271.78 243.6622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d2126f86-8762-4a7e-aa08-daf9230ed219")
-		(property "Reference" "D11"
-			(at 271.78 256.3622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 270.51 247.4722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "TPD4E05U06_PASS"
-			(at 271.78 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Suppressors 4-CH"
-			(at 271.78 243.6622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PART NUMBER" "TPD4E05U06_PASS"
-			(at 266.192 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "TPD4E05U06"
-			(at 266.192 236.0422 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "MANUFACTURER" "TEXAS INSTRUMENTS"
-			(at 284.48 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "PART SYMBOL" "TPD4E05U06DQAR"
-			(at 287.02 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "5"
-			(uuid "b9b1ef8a-442d-47b2-94f8-e13fd49de2a0")
-		)
-		(pin "1"
-			(uuid "1f1e06c3-a21a-411c-946e-3cac20f29edf")
-		)
-		(pin "2"
-			(uuid "02fb6971-1927-4096-a883-22e7a0f09fa7")
-		)
-		(pin "4"
-			(uuid "c80feadc-1e67-4cb1-90b0-f4d66367b46f")
-		)
-		(pin "3"
-			(uuid "276838e6-9ba9-4bdf-9f83-abef022fd45f")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
 		(at 236.22 134.4422 0)
 		(unit 1)
@@ -225974,80 +223106,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:3V3_BAR")
-		(at 251.46 197.9422 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df9ca76f-a5ac-4ab1-8380-dd0535d813fd")
-		(property "Reference" "#PWR?"
-			(at 251.46 197.9422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 251.46 194.1322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 197.9422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "4d2c4efc-1ac4-4351-96e0-7ef66ebf0b67")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
 		(at 223.52 134.4422 0)
 		(unit 1)
@@ -226111,80 +223169,6 @@
 		)
 		(pin ""
 			(uuid "572da244-ebeb-4cf0-97b5-f6592669c2a4")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 167.64 253.8222 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb99b2e6-2cb7-44e4-810e-da8a29931bf7")
-		(property "Reference" "#PWR?"
-			(at 167.64 253.8222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 167.64 257.6322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "460f4d0d-b867-41d6-ab3c-2d3fd2c87a4d")
 		)
 		(instances
 			(project "v0-import"
@@ -226467,155 +223451,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 111.76 205.5622 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3d4b9c5-a657-4aea-816d-cfb76979cee2")
-		(property "Reference" "#PWR?"
-			(at 111.76 205.5622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 107.95 205.5622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 111.76 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "50eaa852-9e14-4674-b5da-d68b3ec8b6ae")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 119.38 253.8222 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f84a5ee3-6b7d-4fc3-a9c5-0506ef2c7f6c")
-		(property "Reference" "#PWR?"
-			(at 119.38 253.8222 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 119.38 257.6322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 253.8222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "5baa000a-e192-486e-b45d-a81a3d029eea")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Zynq-Video-Board-Rev-1.2:root_3_LED_Zynq-Video-Board-Rev-1.2.SCHLIB")
 		(at 198.12 126.8222 0)
 		(unit 1)
@@ -226740,81 +223575,6 @@
 			(project "v0-import"
 				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
 					(reference "LED4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Zynq-Video-Board-Rev-1.2-altium-import:GND_BAR")
-		(at 167.64 205.5622 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ffd53a90-1232-4a41-b2f1-fe062f896f8e")
-		(property "Reference" "#PWR?"
-			(at 167.64 205.5622 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 171.45 205.5622 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 205.5622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "2ba239fb-e3e4-435b-b144-edc76ce59405")
-		)
-		(instances
-			(project "v0-import"
-				(path "/fc8938e8-9cc1-45f4-837a-29bb48576a73"
-					(reference "#PWR?")
 					(unit 1)
 				)
 			)
