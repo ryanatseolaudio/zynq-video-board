@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Zynq-Video-Board-Rev-1.2") (type "Altium") (uri "${KIPRJMOD}/Zynq-Video-Board-Rev-1.2.SCHLIB") (options "") (descr ""))
+)
