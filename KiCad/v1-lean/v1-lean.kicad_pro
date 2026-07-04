@@ -737,7 +737,7 @@
         "uuid": "2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-200,PWR_LED1,GND1,DBG1,FAN1",
     "variants": [
       {
         "name": "Production"

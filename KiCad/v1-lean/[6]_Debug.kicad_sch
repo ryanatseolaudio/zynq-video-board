@@ -225737,7 +225737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "008b7119-9edd-49b6-9db9-c8eafa48cb0a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0145"
 			(at 193.04 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -225794,7 +225794,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -225811,7 +225811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "018922d1-e552-41bc-952e-ac5a954840fa")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0163"
 			(at 309.88 91.2622 0)
 			(hide yes)
 			(show_name no)
@@ -225868,7 +225868,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -225885,7 +225885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "040462b1-8e46-4bbb-9ec1-1c5809dd7470")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0122"
 			(at 83.82 152.2222 0)
 			(hide yes)
 			(show_name no)
@@ -225942,7 +225942,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -225959,7 +225959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "045ed978-084f-4f02-808b-7924900a73d6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0143"
 			(at 182.88 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -226016,7 +226016,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -226033,7 +226033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08abe7c8-783c-4902-a3fd-8baf773bbb2a")
-		(property "Reference" "DBG"
+		(property "Reference" "DBG1"
 			(at 29.464 108.7882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -226146,7 +226146,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "DBG")
+					(reference "DBG1")
 					(unit 1)
 				)
 			)
@@ -226298,7 +226298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09ff4573-dc69-47fe-9834-da489ab9fd98")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0161"
 			(at 287.02 180.1622 0)
 			(hide yes)
 			(show_name no)
@@ -226355,7 +226355,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -226679,7 +226679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1128c2c2-4bca-4aae-a00a-9d2af44a0b23")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0132"
 			(at 129.54 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -226736,7 +226736,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -226753,7 +226753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11bcc27b-677c-4937-8a42-648b9886d2d8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0169"
 			(at 373.38 98.8822 0)
 			(hide yes)
 			(show_name no)
@@ -226810,7 +226810,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -226827,7 +226827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18f27635-69bb-4f08-87df-7a32802d06bd")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0159"
 			(at 279.4 124.2822 0)
 			(hide yes)
 			(show_name no)
@@ -226884,7 +226884,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -227206,7 +227206,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23390d5e-a87d-449a-b558-03e7ca8024c1")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0165"
 			(at 322.58 91.2622 0)
 			(hide yes)
 			(show_name no)
@@ -227263,7 +227263,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -227280,7 +227280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "240448b8-c2c3-48e7-9710-3672f2d6eee0")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0162"
 			(at 307.34 55.7022 0)
 			(hide yes)
 			(show_name no)
@@ -227337,7 +227337,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -227354,7 +227354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25ef4080-00aa-4a9c-99e1-a8d6b4311b38")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0114"
 			(at 53.34 83.6422 0)
 			(hide yes)
 			(show_name no)
@@ -227411,7 +227411,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -227581,7 +227581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "289db8fb-d428-423b-a6e6-346d6fcd7b69")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0118"
 			(at 71.12 126.8222 0)
 			(hide yes)
 			(show_name no)
@@ -227639,7 +227639,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -227940,7 +227940,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28e4d97e-fce8-4ed8-a2c6-09a44d50fdd2")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0138"
 			(at 160.02 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -227997,7 +227997,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -228014,7 +228014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2972fbb7-b561-4fde-8cd0-bdf9fc1099db")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0116"
 			(at 60.96 68.4022 0)
 			(hide yes)
 			(show_name no)
@@ -228071,7 +228071,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -228088,7 +228088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "298fcd8b-b0ac-44eb-b3f0-89e8b6f598b6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0144"
 			(at 182.88 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -228145,7 +228145,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -228432,7 +228432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eb9d9a6-38e3-44b7-83d6-7ecd84cd28a2")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0133"
 			(at 139.7 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -228489,7 +228489,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -228506,7 +228506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31cf45f1-3c01-4684-ae82-705955f0af77")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0121"
 			(at 76.2 251.2822 0)
 			(hide yes)
 			(show_name no)
@@ -228564,7 +228564,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -228581,7 +228581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33820d67-e9de-4bc6-886d-6a203509bd40")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0157"
 			(at 269.24 203.0222 0)
 			(hide yes)
 			(show_name no)
@@ -228638,7 +228638,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -228655,7 +228655,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35a8ed70-1ff1-4d7c-8b9a-0c5c2ecb6560")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0154"
 			(at 231.14 114.1222 0)
 			(hide yes)
 			(show_name no)
@@ -228712,7 +228712,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -228729,7 +228729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a7c77a3-b7a6-4edd-9b1b-88d82b386e1d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0127"
 			(at 106.68 220.8022 0)
 			(hide yes)
 			(show_name no)
@@ -228786,7 +228786,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -228803,7 +228803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c71e407-9c8a-470c-9386-55cc3d1e516d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0164"
 			(at 320.04 215.7222 0)
 			(hide yes)
 			(show_name no)
@@ -228860,7 +228860,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -228877,7 +228877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e6dd909-3ef9-41a3-9636-ceba719d26c9")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0146"
 			(at 193.04 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -228934,7 +228934,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -228951,7 +228951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f61ac66-8161-4135-817a-adf6a7d851eb")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0130"
 			(at 119.38 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -229008,7 +229008,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -229025,7 +229025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42628cf9-1551-4262-ae95-8d05d1bc2abe")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0128"
 			(at 106.68 256.3622 0)
 			(hide yes)
 			(show_name no)
@@ -229082,7 +229082,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -229099,7 +229099,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4357eaa4-8cd8-4b43-bffb-22d98ee760cf")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0148"
 			(at 203.2 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -229156,7 +229156,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -229173,7 +229173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47b06ef8-c05e-44a8-ba2c-7ae2a5a3fa8d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0153"
 			(at 218.44 124.2822 0)
 			(hide yes)
 			(show_name no)
@@ -229230,7 +229230,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -229984,7 +229984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5285ef37-56bf-46da-9229-c1b4185792ef")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0142"
 			(at 172.72 251.2822 0)
 			(hide yes)
 			(show_name no)
@@ -230042,7 +230042,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -230059,7 +230059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53c786a5-eae6-438a-9786-5176357d22af")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0149"
 			(at 203.2 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -230116,7 +230116,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -230262,7 +230262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57432aeb-7998-4af8-8471-e140bbc96887")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0155"
 			(at 266.7 114.1222 0)
 			(hide yes)
 			(show_name no)
@@ -230319,7 +230319,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -230776,7 +230776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c5f782b-74de-4e18-8c67-ba17e08e9903")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0170"
 			(at 381 73.4822 0)
 			(hide yes)
 			(show_name no)
@@ -230833,7 +230833,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -230850,7 +230850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cdf1b50-3a31-4a2c-bbfc-07008f4d29ee")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0117"
 			(at 60.96 83.6422 0)
 			(hide yes)
 			(show_name no)
@@ -230907,7 +230907,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -231056,7 +231056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78f43d31-dafe-4a0e-aa59-cdd034dde2d8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0160"
 			(at 284.48 91.2622 0)
 			(hide yes)
 			(show_name no)
@@ -231113,7 +231113,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -231130,7 +231130,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d3e7ce8-5ed4-4aaa-ae7b-197d281d3209")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0152"
 			(at 218.44 114.1222 0)
 			(hide yes)
 			(show_name no)
@@ -231187,7 +231187,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -231498,7 +231498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8855a37a-c578-472a-8613-94c8e0e02aec")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0124"
 			(at 95.25 225.8822 0)
 			(hide yes)
 			(show_name no)
@@ -231555,7 +231555,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -231572,7 +231572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88849f6c-e434-4418-97b5-beb9513fda0f")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0113"
 			(at 53.34 68.4022 0)
 			(hide yes)
 			(show_name no)
@@ -231629,7 +231629,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -231945,7 +231945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "913b92e2-eaf3-479c-8208-d16cf5cd21b7")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0115"
 			(at 53.34 187.7822 0)
 			(hide yes)
 			(show_name no)
@@ -232002,7 +232002,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -232172,7 +232172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92632338-8ab1-46e3-b8ad-579bccb7920b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0168"
 			(at 358.14 68.4022 0)
 			(hide yes)
 			(show_name no)
@@ -232229,7 +232229,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -232399,7 +232399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96a918a5-49fd-4028-a2cc-baf9209529a6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0140"
 			(at 172.72 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -232456,7 +232456,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -232473,7 +232473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9acf653d-ae82-47ee-8726-927bd9272cdf")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0136"
 			(at 149.86 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -232530,7 +232530,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -232701,7 +232701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a05abd13-dab8-418d-a93a-fead29357ad4")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0126"
 			(at 99.06 200.4822 0)
 			(hide yes)
 			(show_name no)
@@ -232758,7 +232758,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -232903,7 +232903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a220e108-d001-41a7-bd02-c44e540179fd")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0158"
 			(at 279.4 114.1222 0)
 			(hide yes)
 			(show_name no)
@@ -232960,7 +232960,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -233412,7 +233412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af1d60ec-b307-46cc-9999-cf7bf28a2c78")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0111"
 			(at 25.4 101.4222 0)
 			(hide yes)
 			(show_name no)
@@ -233469,7 +233469,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -233486,7 +233486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afa69aa8-6af2-4bb7-b443-9192f37fc153")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0135"
 			(at 149.86 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -233543,7 +233543,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -233560,7 +233560,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3d13063-317f-4c1c-a8aa-0086041f205d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0151"
 			(at 205.74 220.8022 0)
 			(hide yes)
 			(show_name no)
@@ -233617,7 +233617,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -233775,7 +233775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b67740a0-9633-43d8-8164-afa4a9b1f6b3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0131"
 			(at 129.54 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -233832,7 +233832,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -233849,7 +233849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6bcf14a-51ba-4e6a-929a-3234c7843a60")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0120"
 			(at 76.2 228.4222 0)
 			(hide yes)
 			(show_name no)
@@ -233906,7 +233906,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -233923,7 +233923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7a7c679-0b5b-4ea8-9f95-6f563d7fb310")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0119"
 			(at 71.12 147.1422 0)
 			(hide yes)
 			(show_name no)
@@ -233981,7 +233981,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -233998,7 +233998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b94808c7-6462-4429-832a-ac4b1f1984c1")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0134"
 			(at 139.7 81.1022 0)
 			(hide yes)
 			(show_name no)
@@ -234055,7 +234055,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -234072,7 +234072,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b980d71c-1b51-4ad8-a897-26a90ba1d9b7")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0125"
 			(at 96.52 119.2022 0)
 			(hide yes)
 			(show_name no)
@@ -234129,7 +234129,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -234299,7 +234299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbeb6791-af1b-4405-8af5-47264b512359")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0156"
 			(at 269.24 124.2822 0)
 			(hide yes)
 			(show_name no)
@@ -234356,7 +234356,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -234526,7 +234526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2bfad1f-3aa7-41f3-a675-18dc47fb62b0")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0123"
 			(at 86.36 187.7822 0)
 			(hide yes)
 			(show_name no)
@@ -234583,7 +234583,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -234600,7 +234600,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5606e5f-bc8d-408c-a36f-18a1968e2644")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0139"
 			(at 172.72 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -234657,7 +234657,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -235385,7 +235385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e05eb048-139d-4e55-a120-c14974419838")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0166"
 			(at 347.98 68.4022 0)
 			(hide yes)
 			(show_name no)
@@ -235442,7 +235442,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -235459,7 +235459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e61129c4-6965-4b04-adcd-960406ceccdd")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0110"
 			(at 25.4 63.3222 0)
 			(hide yes)
 			(show_name no)
@@ -235516,7 +235516,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -235533,7 +235533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6a7ac10-7999-4559-ad91-29f6379499aa")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0147"
 			(at 193.04 225.8822 0)
 			(hide yes)
 			(show_name no)
@@ -235590,7 +235590,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -235607,7 +235607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea1e338f-9274-4d68-bb8e-291d50e6bf6b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0167"
 			(at 347.98 96.3422 0)
 			(hide yes)
 			(show_name no)
@@ -235664,7 +235664,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -235681,7 +235681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb11ab9e-37e9-4e40-8769-1f1a1e7af752")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0129"
 			(at 119.38 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -235738,7 +235738,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -235755,7 +235755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa2adc20-da07-4992-8851-03de5884f3c6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0150"
 			(at 203.2 256.3622 0)
 			(hide yes)
 			(show_name no)
@@ -235812,7 +235812,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -235829,7 +235829,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa8ac615-2209-4877-9181-927d16a4f816")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0141"
 			(at 172.72 228.4222 0)
 			(hide yes)
 			(show_name no)
@@ -235886,7 +235886,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -236037,7 +236037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc27a6ac-5892-483c-b018-6b2705d8f71c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0112"
 			(at 25.4 119.2022 0)
 			(hide yes)
 			(show_name no)
@@ -236094,7 +236094,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -236252,7 +236252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcf8a395-bd47-418e-bfa2-19f9311d149d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0137"
 			(at 160.02 76.0222 0)
 			(hide yes)
 			(show_name no)
@@ -236309,7 +236309,7 @@
 		(instances
 			(project "v1-lean"
 				(path "/2a8cfae6-6a46-42da-9d69-1e12b0c6dd96"
-					(reference "#PWR?")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
